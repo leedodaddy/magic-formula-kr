@@ -559,7 +559,7 @@
 "tickers": [
 "CRM"
 ],
-"mcap": 150452630000.0
+"mcap": 145516760000.0
 },
 {
 "name": "Intuitive Surgical Inc.",
@@ -723,18 +723,18 @@
 "mcap": 119361857394.0
 },
 {
-"name": "Medtronic plc.",
-"tickers": [
-"MDT"
-],
-"mcap": 118895866876.0
-},
-{
 "name": "Newmont Corporation",
 "tickers": [
 "NEM"
 ],
 "mcap": 115208489746.0
+},
+{
+"name": "Medtronic plc.",
+"tickers": [
+"MDT"
+],
+"mcap": 113993447783.0
 },
 {
 "name": "CME Group Inc.",
@@ -1637,7 +1637,7 @@
 "tickers": [
 "ZS"
 ],
-"mcap": 49732237717.0
+"mcap": 49732640417.0
 },
 {
 "name": "Devon Energy Corporation",
@@ -1927,18 +1927,18 @@
 "mcap": 40895860705.0
 },
 {
+"name": "Okta Inc.",
+"tickers": [
+"OKTA"
+],
+"mcap": 40607565114.0
+},
+{
 "name": "Workday Inc.",
 "tickers": [
 "WDAY"
 ],
 "mcap": 40586140000.0
-},
-{
-"name": "Okta Inc.",
-"tickers": [
-"OKTA"
-],
-"mcap": 40574189180.0
 },
 {
 "name": "Sysco Corporation",
@@ -2362,13 +2362,6 @@
 "mcap": 29650941815.0
 },
 {
-"name": "Dollar General Corporation",
-"tickers": [
-"DG"
-],
-"mcap": 29568716822.0
-},
-{
 "name": "Atmos Energy Corporation",
 "tickers": [
 "ATO"
@@ -2395,6 +2388,13 @@
 "VRSN"
 ],
 "mcap": 29292880500.0
+},
+{
+"name": "Dollar General Corporation",
+"tickers": [
+"DG"
+],
+"mcap": 29270104758.0
 },
 {
 "name": "Veralto Corp",
@@ -2517,13 +2517,6 @@
 "mcap": 27332169080.0
 },
 {
-"name": "Ulta Beauty Inc.",
-"tickers": [
-"ULTA"
-],
-"mcap": 27207006372.0
-},
-{
 "name": "EchoStar Corporation",
 "tickers": [
 "ECHO"
@@ -2571,6 +2564,13 @@
 "CHD"
 ],
 "mcap": 26780196620.0
+},
+{
+"name": "Ulta Beauty Inc.",
+"tickers": [
+"ULTA"
+],
+"mcap": 26716214742.0
 },
 {
 "name": "DexCom Inc.",
@@ -2692,6 +2692,13 @@
 "mcap": 24968947558.0
 },
 {
+"name": "Rubrik Inc.",
+"tickers": [
+"RBRK"
+],
+"mcap": 24858209876.0
+},
+{
 "name": "STERIS plc (Ireland)",
 "tickers": [
 "STE"
@@ -2704,13 +2711,6 @@
 "EIX"
 ],
 "mcap": 24699491716.0
-},
-{
-"name": "Rubrik Inc.",
-"tickers": [
-"RBRK"
-],
-"mcap": 24636058818.0
 },
 {
 "name": "Samsara Inc.",
@@ -2979,6 +2979,13 @@
 "mcap": 21493951848.0
 },
 {
+"name": "Credo Technology Group Holding Ltd",
+"tickers": [
+"CRDO"
+],
+"mcap": 21482738484.0
+},
+{
 "name": "LPL Financial Holdings Inc.",
 "tickers": [
 "LPLA"
@@ -2991,13 +2998,6 @@
 "PTC"
 ],
 "mcap": 21435540124.0
-},
-{
-"name": "Credo Technology Group Holding Ltd",
-"tickers": [
-"CRDO"
-],
-"mcap": 21353217404.0
 },
 {
 "name": "Reliance Inc.",
@@ -3653,6 +3653,13 @@
 "mcap": 15463531411.0
 },
 {
+"name": "Netskope Inc.",
+"tickers": [
+"NTSK"
+],
+"mcap": 15425908669.0
+},
+{
 "name": "Corebridge Financial Inc.",
 "tickers": [
 "CRBG"
@@ -3679,13 +3686,6 @@
 "APA"
 ],
 "mcap": 15177850206.0
-},
-{
-"name": "Netskope Inc.",
-"tickers": [
-"NTSK"
-],
-"mcap": 15130004308.0
 },
 {
 "name": "W. P. Carey Inc. REIT",
@@ -4052,13 +4052,6 @@
 "mcap": 13193585157.0
 },
 {
-"name": "Dick's Sporting Goods Inc",
-"tickers": [
-"DKS"
-],
-"mcap": 13149569836.0
-},
-{
 "name": "Watsco Inc.",
 "tickers": [
 "WSO"
@@ -4263,6 +4256,13 @@
 "mcap": 12319932392.0
 },
 {
+"name": "Dick's Sporting Goods Inc",
+"tickers": [
+"DKS"
+],
+"mcap": 12313530452.0
+},
+{
 "name": "Huntington Ingalls Industries Inc.",
 "tickers": [
 "HII"
@@ -4317,13 +4317,6 @@
 "GDDY"
 ],
 "mcap": 11908569265.0
-},
-{
-"name": "Five Below Inc.",
-"tickers": [
-"FIVE"
-],
-"mcap": 11781563490.0
 },
 {
 "name": "Range Resources Corporation",
@@ -4436,6 +4429,13 @@
 "FDS"
 ],
 "mcap": 11435902649.0
+},
+{
+"name": "Five Below Inc.",
+"tickers": [
+"FIVE"
+],
+"mcap": 11419186804.0
 },
 {
 "name": "Regal Rexnord Corporation",
@@ -4611,14 +4611,14 @@
 "tickers": [
 "HRL"
 ],
-"mcap": 10737344108.0
+"mcap": 10737915985.0
 },
 {
 "name": "Donaldson Company Inc.",
 "tickers": [
 "DCI"
 ],
-"mcap": 10684595691.0
+"mcap": 10670866125.0
 },
 {
 "name": "TG Therapeutics Inc.",
@@ -5088,7 +5088,7 @@
 "tickers": [
 "GTLB"
 ],
-"mcap": 9034718000.0
+"mcap": 9019356376.0
 },
 {
 "name": "AptarGroup Inc.",
@@ -6026,7 +6026,7 @@
 "tickers": [
 "IBP"
 ],
-"mcap": 6895057215.0
+"mcap": 6898510278.0
 },
 {
 "name": "SM Energy Company",
@@ -6773,6 +6773,13 @@
 "mcap": 5535444285.0
 },
 {
+"name": "Victorias Secret & Co.",
+"tickers": [
+"VSXY"
+],
+"mcap": 5534842837.0
+},
+{
 "name": "RadNet Inc.",
 "tickers": [
 "RDNT"
@@ -6785,13 +6792,6 @@
 "HOMB"
 ],
 "mcap": 5527708351.0
-},
-{
-"name": "Victorias Secret & Co.",
-"tickers": [
-"VSXY"
-],
-"mcap": 5527647903.0
 },
 {
 "name": "AeroVironment Inc.",
@@ -6892,13 +6892,6 @@
 "mcap": 5379000697.0
 },
 {
-"name": "Macy's Inc",
-"tickers": [
-"M"
-],
-"mcap": 5341062411.0
-},
-{
 "name": "Blue Owl Capital Corporation",
 "tickers": [
 "OBDC"
@@ -6960,6 +6953,13 @@
 "HGTY"
 ],
 "mcap": 5299889420.0
+},
+{
+"name": "Macy's Inc",
+"tickers": [
+"M"
+],
+"mcap": 5299488624.0
 },
 {
 "name": "Braze Inc.",
@@ -7823,13 +7823,6 @@
 "mcap": 4437126226.0
 },
 {
-"name": "Argan Inc.",
-"tickers": [
-"AGX"
-],
-"mcap": 4434412161.0
-},
-{
 "name": "Relay Therapeutics Inc.",
 "tickers": [
 "RLAY"
@@ -7877,6 +7870,13 @@
 "VRDN"
 ],
 "mcap": 4385627300.0
+},
+{
+"name": "Argan Inc.",
+"tickers": [
+"AGX"
+],
+"mcap": 4371476303.0
 },
 {
 "name": "Silgan Holdings Inc.",
@@ -8467,6 +8467,13 @@
 "mcap": 3737679791.0
 },
 {
+"name": "NovaGold Corp Voting",
+"tickers": [
+"NG"
+],
+"mcap": 3721023225.0
+},
+{
 "name": "Envista Holdings Corporation",
 "tickers": [
 "NVST"
@@ -8566,13 +8573,6 @@
 "mcap": 3612817571.0
 },
 {
-"name": "Neptune Insurance Holdings Inc.",
-"tickers": [
-"NP"
-],
-"mcap": 3605593069.0
-},
-{
 "name": "Hims & Hers Health Inc.",
 "tickers": [
 "HIMS"
@@ -8585,6 +8585,13 @@
 "SLS"
 ],
 "mcap": 3604229790.0
+},
+{
+"name": "Neptune Insurance Holdings Inc.",
+"tickers": [
+"NP"
+],
+"mcap": 3601523997.0
 },
 {
 "name": "Independent Bank Corp.",
@@ -8938,6 +8945,13 @@
 "mcap": 3338870037.0
 },
 {
+"name": "Archer Aviation Inc.",
+"tickers": [
+"ACHR"
+],
+"mcap": 3334106342.0
+},
+{
 "name": "Crane NXT Co.",
 "tickers": [
 "CXT"
@@ -9274,13 +9288,6 @@
 "mcap": 3085240801.0
 },
 {
-"name": "Kohl's Corporation",
-"tickers": [
-"KSS"
-],
-"mcap": 3075902953.0
-},
-{
 "name": "Xencor Inc.",
 "tickers": [
 "XNCR"
@@ -9356,6 +9363,13 @@
 "MGEE"
 ],
 "mcap": 3017938262.0
+},
+{
+"name": "Kohl's Corporation",
+"tickers": [
+"KSS"
+],
+"mcap": 3010481752.0
 },
 {
 "name": "Hercules Capital Inc.",
@@ -9652,13 +9666,6 @@
 "mcap": 2784326052.0
 },
 {
-"name": "Archer Aviation Inc.",
-"tickers": [
-"ACHR"
-],
-"mcap": 2781990544.0
-},
-{
 "name": "NMI Holdings Inc.",
 "tickers": [
 "NMIH"
@@ -9804,6 +9811,13 @@
 "AD"
 ],
 "mcap": 2651657500.0
+},
+{
+"name": "A10 Networks Inc.",
+"tickers": [
+"ATEN"
+],
+"mcap": 2650504450.0
 },
 {
 "name": "Ondas Inc.",
@@ -10016,13 +10030,6 @@
 "mcap": 2481704422.0
 },
 {
-"name": "A10 Networks Inc.",
-"tickers": [
-"ATEN"
-],
-"mcap": 2476771516.0
-},
-{
 "name": "Talos Energy Inc.",
 "tickers": [
 "TALO"
@@ -10042,6 +10049,13 @@
 "VCYT"
 ],
 "mcap": 2474123417.0
+},
+{
+"name": "Lycia Therapeutics Inc.",
+"tickers": [
+"LYCA"
+],
+"mcap": 2473758948.0
 },
 {
 "name": "Amplitude Inc.",
@@ -10393,13 +10407,6 @@
 "PRGO"
 ],
 "mcap": 2237486177.0
-},
-{
-"name": "Lycia Therapeutics Inc.",
-"tickers": [
-"LYCA"
-],
-"mcap": 2233293744.0
 },
 {
 "name": "Trevi Therapeutics Inc.",
@@ -11707,6 +11714,13 @@
 "mcap": 1626605591.0
 },
 {
+"name": "Cracker Barrel Old Country Store Inc",
+"tickers": [
+"CBRL"
+],
+"mcap": 1620390445.0
+},
+{
 "name": "Intellia Therapeutics Inc.",
 "tickers": [
 "NTLA"
@@ -11726,13 +11740,6 @@
 "BY"
 ],
 "mcap": 1616835357.0
-},
-{
-"name": "Cracker Barrel Old Country Store Inc",
-"tickers": [
-"CBRL"
-],
-"mcap": 1614739543.0
 },
 {
 "name": "Blackrock MuniHoldings New Jersey Quality Fund Inc.",
@@ -12127,6 +12134,13 @@
 "mcap": 1449183628.0
 },
 {
+"name": "Sprinklr Inc.",
+"tickers": [
+"CXM"
+],
+"mcap": 1448137943.0
+},
+{
 "name": "Lumexa Imaging Holdings Inc.",
 "tickers": [
 "LMRI"
@@ -12146,13 +12160,6 @@
 "LOB"
 ],
 "mcap": 1444670775.0
-},
-{
-"name": "Sprinklr Inc.",
-"tickers": [
-"CXM"
-],
-"mcap": 1444105735.0
 },
 {
 "name": "U.S. Physical Therapy Inc.",
@@ -12976,13 +12983,6 @@
 "mcap": 1154737004.0
 },
 {
-"name": "PagerDuty Inc.",
-"tickers": [
-"PD"
-],
-"mcap": 1154580136.0
-},
-{
 "name": "Nutex Health Inc.",
 "tickers": [
 "NUTX"
@@ -13009,6 +13009,13 @@
 "STRA"
 ],
 "mcap": 1147717561.0
+},
+{
+"name": "PagerDuty Inc.",
+"tickers": [
+"PD"
+],
+"mcap": 1145837007.0
 },
 {
 "name": "Willdan Group Inc.",
@@ -14006,6 +14013,13 @@
 "mcap": 907053013.0
 },
 {
+"name": "Summit Hotel Properties Inc.",
+"tickers": [
+"INN"
+],
+"mcap": 906890787.0
+},
+{
 "name": "ASA Gold and Precious Metals Limited",
 "tickers": [
 "ASA"
@@ -14090,6 +14104,13 @@
 "mcap": 888291118.0
 },
 {
+"name": "Smith & Wesson Brands Inc.",
+"tickers": [
+"SWBI"
+],
+"mcap": 888116254.0
+},
+{
 "name": "Vistance Networks Inc.",
 "tickers": [
 "VISN"
@@ -14109,13 +14130,6 @@
 "DEC"
 ],
 "mcap": 885755475.0
-},
-{
-"name": "Smith & Wesson Brands Inc.",
-"tickers": [
-"SWBI"
-],
-"mcap": 885563510.0
 },
 {
 "name": "Sabine Royalty Trust",
@@ -14854,13 +14868,6 @@
 "mcap": 723484144.0
 },
 {
-"name": "Summit Hotel Properties Inc.",
-"tickers": [
-"INN"
-],
-"mcap": 722246787.0
-},
-{
 "name": "BlackSky Technology Inc.",
 "tickers": [
 "BKSY"
@@ -15341,7 +15348,7 @@
 "tickers": [
 "PHR"
 ],
-"mcap": 637468595.0
+"mcap": 641585920.0
 },
 {
 "name": "4D Molecular Therapeutics Inc.",
@@ -15743,6 +15750,13 @@
 "mcap": 570215933.0
 },
 {
+"name": "Elroy Air Inc.",
+"tickers": [
+"ELRY"
+],
+"mcap": 569790920.0
+},
+{
 "name": "CompX International Inc.",
 "tickers": [
 "CIX"
@@ -15999,7 +16013,7 @@
 "tickers": [
 "TITN"
 ],
-"mcap": 527842880.0
+"mcap": 527863919.0
 },
 {
 "name": "REGENXBIO Inc.",
@@ -16335,7 +16349,7 @@
 "tickers": [
 "VLGEA"
 ],
-"mcap": 491125900.0
+"mcap": 491107258.0
 },
 {
 "name": "Invesco Value Municipal Income Trust",
@@ -17206,6 +17220,13 @@
 "mcap": 393748269.0
 },
 {
+"name": "Transcontinental Realty Investors Inc.",
+"tickers": [
+"TCI"
+],
+"mcap": 391669798.0
+},
+{
 "name": "Red Cat Holdings Inc.",
 "tickers": [
 "RCAT"
@@ -17246,13 +17267,6 @@
 "PCB"
 ],
 "mcap": 386145268.0
-},
-{
-"name": "Transcontinental Realty Investors Inc.",
-"tickers": [
-"TCI"
-],
-"mcap": 385659066.0
 },
 {
 "name": "Berto Acquisition Corp.",
@@ -17505,19 +17519,5 @@
 "CCAP"
 ],
 "mcap": 362564168.0
-},
-{
-"name": "Haverty Furniture Companies Inc.",
-"tickers": [
-"HVT"
-],
-"mcap": 361460251.0
-},
-{
-"name": "BNY Mellon Strategic Municipals Inc.",
-"tickers": [
-"LEO"
-],
-"mcap": 361286953.0
 }
 ]
