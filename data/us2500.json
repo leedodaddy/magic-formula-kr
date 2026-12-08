@@ -11336,6 +11336,13 @@
 "mcap": 1724503160.0
 },
 {
+"name": "PIMCO Dynamic Income Opportunities Fund Common Shares of Beneficial Interest",
+"tickers": [
+"PDO"
+],
+"mcap": 1723578092.0
+},
+{
 "name": "UWM Holdings Corporation",
 "tickers": [
 "UWMC"
@@ -11369,13 +11376,6 @@
 "NN"
 ],
 "mcap": 1711711399.0
-},
-{
-"name": "PIMCO Dynamic Income Opportunities Fund Common Shares of Beneficial Interest",
-"tickers": [
-"PDO"
-],
-"mcap": 1710678745.0
 },
 {
 "name": "German American Bancorp Inc.",
@@ -11879,7 +11879,7 @@
 "tickers": [
 "BDJ"
 ],
-"mcap": 1511322775.0
+"mcap": 1510791066.0
 },
 {
 "name": "Stepan Company",
@@ -13887,13 +13887,6 @@
 "mcap": 913566127.0
 },
 {
-"name": "ASA Gold and Precious Metals Limited",
-"tickers": [
-"ASA"
-],
-"mcap": 910290570.0
-},
-{
 "name": "TaskUs Inc.",
 "tickers": [
 "TASK"
@@ -14221,6 +14214,13 @@
 "BBDC"
 ],
 "mcap": 843413951.0
+},
+{
+"name": "ASA Gold and Precious Metals Limited",
+"tickers": [
+"ASA"
+],
+"mcap": 843193846.0
 },
 {
 "name": "MediaAlpha Inc.",
@@ -17416,13 +17416,6 @@
 "mcap": 358676101.0
 },
 {
-"name": "VisionWave Holdings Inc.",
-"tickers": [
-"VWAV"
-],
-"mcap": 358668000.0
-},
-{
 "name": "American Bitcoin Corp.",
 "tickers": [
 "ABTC"
@@ -17519,5 +17512,12 @@
 "ASIX"
 ],
 "mcap": 355433281.0
+},
+{
+"name": "Quad Graphics Inc",
+"tickers": [
+"QUAD"
+],
+"mcap": 354395342.0
 }
 ]
