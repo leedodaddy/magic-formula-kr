@@ -56,14 +56,6 @@
 "industry": "Semiconductors"
 },
 {
-"name": "AES Corporation",
-"tickers": [
-"AES"
-],
-"sector": "Utilities",
-"industry": "Independent Power Producers & Energy Traders"
-},
-{
 "name": "Aflac",
 "tickers": [
 "AFL"
@@ -487,14 +479,6 @@
 ],
 "sector": "Consumer Discretionary",
 "industry": "Computer & Electronics Retail"
-},
-{
-"name": "Bio-Techne",
-"tickers": [
-"TECH"
-],
-"sector": "Health Care",
-"industry": "Life Sciences Tools & Services"
 },
 {
 "name": "Biogen",
@@ -3131,6 +3115,14 @@
 "industry": "Investment Banking & Brokerage"
 },
 {
+"name": "Rocket Companies",
+"tickers": [
+"RKT"
+],
+"sector": "Financials",
+"industry": "Commercial & Residential Mortgage Finance"
+},
+{
 "name": "Rockwell Automation",
 "tickers": [
 "ROK"
@@ -3241,6 +3233,14 @@
 ],
 "sector": "Information Technology",
 "industry": "Systems Software"
+},
+{
+"name": "SharkNinja",
+"tickers": [
+"SN"
+],
+"sector": "Consumer Discretionary",
+"industry": "Household Appliances"
 },
 {
 "name": "Sherwin-Williams",
