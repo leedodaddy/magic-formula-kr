@@ -26,7 +26,7 @@
 "tickers": [
 "NVDA"
 ],
-"mcap": 3024791000000.0
+"mcap": 3012240000000.0
 },
 {
 "name": "Amazon.com Inc.",
@@ -153,7 +153,7 @@
 "tickers": [
 "COST"
 ],
-"mcap": 472907641253.0
+"mcap": 473636171736.0
 },
 {
 "name": "Cisco Systems Inc.",
@@ -2030,7 +2030,7 @@
 "tickers": [
 "P"
 ],
-"mcap": 36361757629.0
+"mcap": 36513207787.0
 },
 {
 "name": "Vulcan Materials Company (Holding Company)",
@@ -2278,13 +2278,6 @@
 "mcap": 29601642795.0
 },
 {
-"name": "Copart Inc. (DE)",
-"tickers": [
-"CPRT"
-],
-"mcap": 29579250051.0
-},
-{
 "name": "Dollar General Corporation",
 "tickers": [
 "DG"
@@ -2403,6 +2396,13 @@
 "MTB"
 ],
 "mcap": 27975451812.0
+},
+{
+"name": "Copart Inc. (DE)",
+"tickers": [
+"CPRT"
+],
+"mcap": 27851339709.0
 },
 {
 "name": "Cincinnati Financial Corporation",
@@ -2608,18 +2608,18 @@
 "mcap": 25016436214.0
 },
 {
+"name": "CoreWeave Inc.",
+"tickers": [
+"CRWV"
+],
+"mcap": 24738113055.0
+},
+{
 "name": "Brown & Brown Inc.",
 "tickers": [
 "BRO"
 ],
 "mcap": 24455638552.0
-},
-{
-"name": "CoreWeave Inc.",
-"tickers": [
-"CRWV"
-],
-"mcap": 24430603055.0
 },
 {
 "name": "Cerebras Systems Inc.",
@@ -2759,7 +2759,7 @@
 "tickers": [
 "ARXS"
 ],
-"mcap": 22470760636.0
+"mcap": 22270106834.0
 },
 {
 "name": "Tenet Healthcare Corporation",
@@ -3435,6 +3435,13 @@
 "mcap": 16352740483.0
 },
 {
+"name": "Rivian Automotive Inc.",
+"tickers": [
+"RIVN"
+],
+"mcap": 16297947329.0
+},
+{
 "name": "Reinsurance Group of America Incorporated",
 "tickers": [
 "RGA"
@@ -3447,13 +3454,6 @@
 "CHRW"
 ],
 "mcap": 16229246363.0
-},
-{
-"name": "Rivian Automotive Inc.",
-"tickers": [
-"RIVN"
-],
-"mcap": 16077589148.0
 },
 {
 "name": "CACI International Inc.",
@@ -3870,6 +3870,13 @@
 "mcap": 13454032531.0
 },
 {
+"name": "SailPoint Inc.",
+"tickers": [
+"SAIL"
+],
+"mcap": 13453897042.0
+},
+{
 "name": "Logitech International S.A.",
 "tickers": [
 "LOGI"
@@ -3896,13 +3903,6 @@
 "BURL"
 ],
 "mcap": 13358450318.0
-},
-{
-"name": "SailPoint Inc.",
-"tickers": [
-"SAIL"
-],
-"mcap": 13350768538.0
 },
 {
 "name": "Mid-America Apartment Communities Inc.",
@@ -4543,6 +4543,13 @@
 "mcap": 10540526964.0
 },
 {
+"name": "Life Time Group Holdings Inc.",
+"tickers": [
+"LTH"
+],
+"mcap": 10512967895.0
+},
+{
 "name": "Hormel Foods Corporation",
 "tickers": [
 "HRL"
@@ -4578,13 +4585,6 @@
 "EVR"
 ],
 "mcap": 10412437965.0
-},
-{
-"name": "Chewy Inc.",
-"tickers": [
-"CHWY"
-],
-"mcap": 10363694115.0
 },
 {
 "name": "EastGroup Properties Inc.",
@@ -4650,11 +4650,11 @@
 "mcap": 10197943888.0
 },
 {
-"name": "Life Time Group Holdings Inc.",
+"name": "Chewy Inc.",
 "tickers": [
-"LTH"
+"CHWY"
 ],
-"mcap": 10129617895.0
+"mcap": 10129092439.0
 },
 {
 "name": "Allison Transmission Holdings Inc.",
@@ -5004,7 +5004,7 @@
 "tickers": [
 "UMBF"
 ],
-"mcap": 8990515181.0
+"mcap": 8990857980.0
 },
 {
 "name": "DigitalOcean Holdings Inc.",
@@ -5704,7 +5704,7 @@
 "tickers": [
 "AVAV"
 ],
-"mcap": 7099652069.0
+"mcap": 7099231153.0
 },
 {
 "name": "V.F. Corporation",
@@ -5907,7 +5907,7 @@
 "tickers": [
 "ESE"
 ],
-"mcap": 6804416422.0
+"mcap": 6811024832.0
 },
 {
 "name": "BOK Financial Corporation",
@@ -6040,7 +6040,7 @@
 "tickers": [
 "CPB"
 ],
-"mcap": 6561163246.0
+"mcap": 6577375508.0
 },
 {
 "name": "Nexstar Media Group Inc.",
@@ -6609,7 +6609,7 @@
 "tickers": [
 "NJR"
 ],
-"mcap": 5572221096.0
+"mcap": 5572771644.0
 },
 {
 "name": "Tenable Holdings Inc.",
@@ -7309,7 +7309,7 @@
 "tickers": [
 "MTN"
 ],
-"mcap": 4730789630.0
+"mcap": 4731011351.0
 },
 {
 "name": "Option Care Health Inc.",
@@ -8272,6 +8272,13 @@
 "mcap": 3673332633.0
 },
 {
+"name": "Korn Ferry",
+"tickers": [
+"KFY"
+],
+"mcap": 3662786735.0
+},
+{
 "name": "iRhythm Holdings Inc.",
 "tickers": [
 "IRTC"
@@ -8284,13 +8291,6 @@
 "CNR"
 ],
 "mcap": 3660991969.0
-},
-{
-"name": "Korn Ferry",
-"tickers": [
-"KFY"
-],
-"mcap": 3660353314.0
 },
 {
 "name": "Organon & Co.",
@@ -9294,6 +9294,13 @@
 "mcap": 2959910008.0
 },
 {
+"name": "A10 Networks Inc.",
+"tickers": [
+"ATEN"
+],
+"mcap": 2952607664.0
+},
+{
 "name": "Rush Street Interactive Inc.",
 "tickers": [
 "RSI"
@@ -9426,13 +9433,6 @@
 "CSQ"
 ],
 "mcap": 2850443939.0
-},
-{
-"name": "A10 Networks Inc.",
-"tickers": [
-"ATEN"
-],
-"mcap": 2846738161.0
 },
 {
 "name": "Mechanics Bancorp",
@@ -9904,12 +9904,11 @@
 "mcap": 2438328876.0
 },
 {
-"name": "John Wiley & Sons Inc.",
+"name": "Ondas Inc.",
 "tickers": [
-"WLYB",
-"WLY"
+"ONDS"
 ],
-"mcap": 2434621776.0
+"mcap": 2435256887.0
 },
 {
 "name": "Quaker Houghton",
@@ -9931,13 +9930,6 @@
 "ACCV"
 ],
 "mcap": 2430000000.0
-},
-{
-"name": "Ondas Inc.",
-"tickers": [
-"ONDS"
-],
-"mcap": 2428199440.0
 },
 {
 "name": "TowneBank",
@@ -9966,6 +9958,14 @@
 "BANR"
 ],
 "mcap": 2415744290.0
+},
+{
+"name": "John Wiley & Sons Inc.",
+"tickers": [
+"WLYB",
+"WLY"
+],
+"mcap": 2415417441.0
 },
 {
 "name": "F&G Annuities & Life Inc.",
@@ -11770,6 +11770,13 @@
 "mcap": 1491987683.0
 },
 {
+"name": "Vor Biopharma Inc.",
+"tickers": [
+"VOR"
+],
+"mcap": 1488790640.0
+},
+{
 "name": "Helios Technologies Inc.",
 "tickers": [
 "HLIO"
@@ -11978,13 +11985,6 @@
 "MYI"
 ],
 "mcap": 1428863534.0
-},
-{
-"name": "Vor Biopharma Inc.",
-"tickers": [
-"VOR"
-],
-"mcap": 1428348498.0
 },
 {
 "name": "Pursuit Attractions and Hospitality Inc.",
@@ -13036,7 +13036,7 @@
 "tickers": [
 "SMPL"
 ],
-"mcap": 1069270814.0
+"mcap": 1070994201.0
 },
 {
 "name": "Forestar Group Inc",
@@ -13310,7 +13310,7 @@
 "tickers": [
 "ODC"
 ],
-"mcap": 999170046.0
+"mcap": 1002794883.0
 },
 {
 "name": "Ridgepost Capital Inc.",
@@ -13789,6 +13789,13 @@
 "mcap": 910185897.0
 },
 {
+"name": "Bambusa Therapeutics Inc.",
+"tickers": [
+"BBTX"
+],
+"mcap": 908518158.0
+},
+{
 "name": "Southside Bancshares Inc.",
 "tickers": [
 "SBSI"
@@ -14060,13 +14067,6 @@
 "SVRA"
 ],
 "mcap": 851606752.0
-},
-{
-"name": "BrightView Holdings Inc.",
-"tickers": [
-"BV"
-],
-"mcap": 850896000.0
 },
 {
 "name": "C3.ai Inc.",
@@ -14476,6 +14476,13 @@
 "mcap": 757888247.0
 },
 {
+"name": "BrightView Holdings Inc.",
+"tickers": [
+"BV"
+],
+"mcap": 757596000.0
+},
+{
 "name": "Tron Inc.",
 "tickers": [
 "TRON"
@@ -14770,13 +14777,6 @@
 "mcap": 705988484.0
 },
 {
-"name": "Bambusa Therapeutics Inc.",
-"tickers": [
-"BBTX"
-],
-"mcap": 705962575.0
-},
-{
 "name": "Peapack-Gladstone Financial Corporation",
 "tickers": [
 "PGC"
@@ -14791,18 +14791,18 @@
 "mcap": 705181192.0
 },
 {
-"name": "Daktronics Inc.",
-"tickers": [
-"DAKT"
-],
-"mcap": 702152690.0
-},
-{
 "name": "Virtus Investment Partners Inc.",
 "tickers": [
 "VRTS"
 ],
 "mcap": 699357869.0
+},
+{
+"name": "Daktronics Inc.",
+"tickers": [
+"DAKT"
+],
+"mcap": 699206191.0
 },
 {
 "name": "Sabre Corporation",
@@ -14896,6 +14896,13 @@
 "mcap": 680438383.0
 },
 {
+"name": "Kura Oncology Inc.",
+"tickers": [
+"KURA"
+],
+"mcap": 680335484.0
+},
+{
 "name": "Delcath Systems Inc.",
 "tickers": [
 "DCTH"
@@ -14950,13 +14957,6 @@
 "ADIG"
 ],
 "mcap": 672619072.0
-},
-{
-"name": "Kura Oncology Inc.",
-"tickers": [
-"KURA"
-],
-"mcap": 672552040.0
 },
 {
 "name": "Shore Bancshares Inc",
@@ -15323,6 +15323,13 @@
 "mcap": 607720176.0
 },
 {
+"name": "Stewards Inc",
+"tickers": [
+"SWRD"
+],
+"mcap": 607286948.0
+},
+{
 "name": "Service Properties Trust Common Shares of Beneficial Interest",
 "tickers": [
 "SVC"
@@ -15547,6 +15554,13 @@
 "mcap": 569169478.0
 },
 {
+"name": "Petco Health and Wellness Company Inc.",
+"tickers": [
+"WOOF"
+],
+"mcap": 568677546.0
+},
+{
 "name": "Royce Micro-Cap Trust Inc.",
 "tickers": [
 "RMT"
@@ -15643,13 +15657,6 @@
 "GCBC"
 ],
 "mcap": 557244124.0
-},
-{
-"name": "Petco Health and Wellness Company Inc.",
-"tickers": [
-"WOOF"
-],
-"mcap": 557178500.0
 },
 {
 "name": "NRC Health",
@@ -15771,18 +15778,18 @@
 "mcap": 542423678.0
 },
 {
+"name": "Barnes & Noble Education Inc",
+"tickers": [
+"BNED"
+],
+"mcap": 541061549.0
+},
+{
 "name": "FuboTV Inc.",
 "tickers": [
 "FUBO"
 ],
 "mcap": 540761943.0
-},
-{
-"name": "Barnes & Noble Education Inc",
-"tickers": [
-"BNED"
-],
-"mcap": 539560414.0
 },
 {
 "name": "Energy Vault Holdings Inc.",
@@ -16387,13 +16394,6 @@
 "mcap": 458816314.0
 },
 {
-"name": "Stewards Inc",
-"tickers": [
-"SWRD"
-],
-"mcap": 457336518.0
-},
-{
 "name": "Aterian Inc.",
 "tickers": [
 "ATER"
@@ -16770,6 +16770,13 @@
 "YDES"
 ],
 "mcap": 424279763.0
+},
+{
+"name": "Aspen Aerogels Inc.",
+"tickers": [
+"ASPN"
+],
+"mcap": 424048613.0
 },
 {
 "name": "Rackspace Technology Inc.",
@@ -17197,13 +17204,6 @@
 "GEVO"
 ],
 "mcap": 376011885.0
-},
-{
-"name": "Aspen Aerogels Inc.",
-"tickers": [
-"ASPN"
-],
-"mcap": 374493613.0
 },
 {
 "name": "NorthEast Community Bancorp Inc.",
