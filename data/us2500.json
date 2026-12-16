@@ -1133,7 +1133,7 @@
 "tickers": [
 "DASH"
 ],
-"mcap": 73143749052.0
+"mcap": 73148114092.0
 },
 {
 "name": "Intuit Inc.",
@@ -1406,7 +1406,7 @@
 "tickers": [
 "HPE"
 ],
-"mcap": 56616372824.0
+"mcap": 56024052269.0
 },
 {
 "name": "Realty Income Corporation",
@@ -2282,7 +2282,7 @@
 "tickers": [
 "EQT"
 ],
-"mcap": 29012962620.0
+"mcap": 29012982471.0
 },
 {
 "name": "Ameren Corporation",
@@ -3709,6 +3709,13 @@
 "mcap": 13944581175.0
 },
 {
+"name": "Super Micro Computer Inc.",
+"tickers": [
+"SMCI"
+],
+"mcap": 13943748623.0
+},
+{
 "name": "SailPoint Inc.",
 "tickers": [
 "SAIL"
@@ -3721,13 +3728,6 @@
 "DT"
 ],
 "mcap": 13908182127.0
-},
-{
-"name": "Super Micro Computer Inc.",
-"tickers": [
-"SMCI"
-],
-"mcap": 13896512896.0
 },
 {
 "name": "Burlington Stores Inc.",
@@ -8748,18 +8748,18 @@
 "mcap": 3215808514.0
 },
 {
-"name": "Post Holdings Inc.",
-"tickers": [
-"POST"
-],
-"mcap": 3208459497.0
-},
-{
 "name": "Guardian Pharmacy Services Inc.",
 "tickers": [
 "GRDN"
 ],
 "mcap": 3205074762.0
+},
+{
+"name": "Post Holdings Inc.",
+"tickers": [
+"POST"
+],
+"mcap": 3203824586.0
 },
 {
 "name": "Universal Display Corporation",
@@ -9967,6 +9967,13 @@
 "mcap": 2328545205.0
 },
 {
+"name": "Digi International Inc.",
+"tickers": [
+"DGII"
+],
+"mcap": 2327093479.0
+},
+{
 "name": "DXP Enterprises Inc.",
 "tickers": [
 "DXPE"
@@ -9994,13 +10001,6 @@
 "RCUS"
 ],
 "mcap": 2315369073.0
-},
-{
-"name": "Digi International Inc.",
-"tickers": [
-"DGII"
-],
-"mcap": 2314183264.0
 },
 {
 "name": "TowneBank",
@@ -10436,6 +10436,13 @@
 "CRCT"
 ],
 "mcap": 2040261896.0
+},
+{
+"name": "Treeline Biosciences Inc.",
+"tickers": [
+"TRLN"
+],
+"mcap": 2034964000.0
 },
 {
 "name": "Anterix Inc.",
@@ -11714,6 +11721,13 @@
 "mcap": 1475967073.0
 },
 {
+"name": "Kestra Medical Technologies Ltd.",
+"tickers": [
+"KMTS"
+],
+"mcap": 1475246630.0
+},
+{
 "name": "Byline Bancorp Inc.",
 "tickers": [
 "BY"
@@ -11763,13 +11777,6 @@
 "mcap": 1461636723.0
 },
 {
-"name": "Kestra Medical Technologies Ltd.",
-"tickers": [
-"KMTS"
-],
-"mcap": 1459859595.0
-},
-{
 "name": "Redwire Corporation",
 "tickers": [
 "RDW"
@@ -11803,13 +11810,6 @@
 "CRAI"
 ],
 "mcap": 1450579199.0
-},
-{
-"name": "iShares iBonds Dec 2026 Term Treasury ETF",
-"tickers": [
-"IBTG"
-],
-"mcap": 1446064393.0
 },
 {
 "name": "BlackRock Income Trust Inc. (The)",
@@ -13046,6 +13046,13 @@
 "mcap": 1062680263.0
 },
 {
+"name": "Strive Inc.",
+"tickers": [
+"ASST"
+],
+"mcap": 1061220058.0
+},
+{
 "name": "Liberty Capital Corporation Series C GCI Group",
 "tickers": [
 "GLIBK",
@@ -13066,13 +13073,6 @@
 "ACEL"
 ],
 "mcap": 1053650305.0
-},
-{
-"name": "Strive Inc.",
-"tickers": [
-"ASST"
-],
-"mcap": 1052237885.0
 },
 {
 "name": "Red Violet Inc.",
@@ -16611,13 +16611,6 @@
 "mcap": 428179132.0
 },
 {
-"name": "Embecta Corp.",
-"tickers": [
-"EMBC"
-],
-"mcap": 428063270.0
-},
-{
 "name": "Suncrete Inc.",
 "tickers": [
 "RMIX"
@@ -16700,6 +16693,13 @@
 "DIN"
 ],
 "mcap": 420429235.0
+},
+{
+"name": "Embecta Corp.",
+"tickers": [
+"EMBC"
+],
+"mcap": 420046335.0
 },
 {
 "name": "Home Bancorp Inc.",
