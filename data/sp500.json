@@ -104,14 +104,6 @@
 "industry": "Specialty Chemicals"
 },
 {
-"name": "Alexandria Real Estate Equities",
-"tickers": [
-"ARE"
-],
-"sector": "Real Estate",
-"industry": "Office REITs"
-},
-{
 "name": "Align Technology",
 "tickers": [
 "ALGN"
@@ -767,6 +759,14 @@
 ],
 "sector": "Communication Services",
 "industry": "Cable & Satellite"
+},
+{
+"name": "Cheniere Energy",
+"tickers": [
+"LNG"
+],
+"sector": "Energy",
+"industry": "Oil & Gas Storage & Transportation"
 },
 {
 "name": "Chevron Corporation",
@@ -2546,14 +2546,6 @@
 "industry": "Investment Banking & Brokerage"
 },
 {
-"name": "Mosaic Company (The)",
-"tickers": [
-"MOS"
-],
-"sector": "Materials",
-"industry": "Fertilizers & Agricultural Chemicals"
-},
-{
 "name": "Motorola Solutions",
 "tickers": [
 "MSI"
@@ -3129,6 +3121,14 @@
 ],
 "sector": "Industrials",
 "industry": "Electrical Components & Equipment"
+},
+{
+"name": "Roivant Sciences",
+"tickers": [
+"ROIV"
+],
+"sector": "Health Care",
+"industry": "Biotechnology"
 },
 {
 "name": "Rollins, Inc.",
